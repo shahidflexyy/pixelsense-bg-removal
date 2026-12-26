@@ -1,0 +1,11 @@
+filename,file_kb,dimensions,mode,processing_sec,output_kb,width,height,category
+aiml_test_image_01_product_bottle.png,2.75,400x400,RGB,404.316,12.09,400,400,product
+aiml_test_image_02_product_shoe.png,2.75,400x400,RGB,22.985,11.79,400,400,product
+aiml_test_image_03_portrait_person.png,2.77,400x400,RGB,18.352,12.05,400,400,portrait
+aiml_test_image_04_product_bag.png,2.74,400x400,RGB,18.235,11.84,400,400,product
+aiml_test_image_05_product_chair.png,2.75,400x400,RGB,18.618,11.49,400,400,product
+aiml_test_image_06_portrait_group.png,2.79,400x400,RGB,21.651,11.93,400,400,portrait
+aiml_test_image_07_product_watch.png,2.74,400x400,RGB,22.526,11.96,400,400,product
+aiml_test_image_08_product_laptop.png,2.76,400x400,RGB,28.115,11.56,400,400,product
+aiml_test_image_09_product_flower.png,2.76,400x400,RGB,18.968,11.84,400,400,product
+aiml_test_image_10_product_food.png,2.74,400x400,RGB,24.753,11.92,400,400,product

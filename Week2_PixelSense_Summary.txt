@@ -1,0 +1,21 @@
+Week 2 Milestone — Core Model Trained + Evaluated (PixelSense Studios)
+
+1. Model Training & Comparison:
+- Dataset: outputs/dataset_50_augmented.csv (50 rows: 40 product, 10 portrait; 70/30 stratified split -> 35 train / 15 test).
+- Primary Model: Random Forest Classifier v2 (n_estimators=100, class_weight="balanced") inside a scikit-learn ColumnTransformer pipeline (StandardScaler on numeric features + OneHotEncoder on categoricals).
+- Artifact Versioned: models/pixelsense_rf_v2.joblib
+
+2. Held-Out Test Set Metrics (n=15):
+- Accuracy:  73.33%
+- Precision (weighted): 0.6286
+- Recall (weighted):    0.7333
+- F1 Score (weighted):  0.6769
+- Per-class breakdown:
+  * product  (n=12): precision 0.79, recall 0.92, F1 0.85
+  * portrait (n=3):  precision 0.00, recall 0.00, F1 0.00
+  * macro avg: precision 0.39, recall 0.46, F1 0.42
+- Diagnostic Note: Class imbalance (4:1) and metadata-only features still limit portrait recall; Week 3 will incorporate visual/pixel-level features or balanced real-world samples alongside FastAPI optimization (< 3s/image target).
+
+3. Acceptance Criterion Evidence & Visuals:
+- Logged 50/50 processed image rows in outputs/week2_50_image_evidence.csv.
+- Saved confusion matrix plot in outputs/week2_confusion_matrix.png.

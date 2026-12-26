@@ -1,0 +1,11 @@
+Week 1 Milestone — Dataset Prep & Baseline (Expanded to 50 Samples)
+Client: PixelSense Studios (Chennai) | Role: AI / ML Intern
+
+1. Dataset Expansion & Null Handling
+Expanded the 10-image PixelSense Studios pack to 50 rows (10 originals + 40 augmented metadata/timing variants; 40 product, 10 portrait) in outputs/dataset_50_augmented.csv. Verified 0 missing values and retained median imputation via pandas fillna.
+
+2. Preprocessing & Feature Rationale
+Encoded categorical features (mode, source_type) with OneHotEncoder and normalized numeric features (file_kb, width, height, processing_sec, output_kb) with StandardScaler inside a scikit-learn ColumnTransformer. As noted earlier, metadata features alone remain weak discriminators for product vs. portrait classification, and the 4:1 imbalance persists until additional real-world portrait samples are collected.
+
+3. Baseline Model & Split Validity
+Trained a Logistic Regression classifier on a 70/30 stratified split (35 train / 15 test), improving test-set sample size from 3 to 15 rows for more reliable baseline verification ahead of Week 2 model/API work.
