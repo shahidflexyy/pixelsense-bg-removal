@@ -20,3 +20,4 @@ Automated batch image background removal API and ML pipeline (FastAPI, rembg, sc
 ## Known Limits
 - Cold start loads the u2net model once at API startup.
 - Sequential loop processes images one-by-one; concurrent worker pools or GPU inference can lower latency further for large batches.
+- **Week 4 — Final Delivery & Presentation:** [WEEK4_REFLECTION.md](WEEK4_REFLECTION.md) · [PRESENTATION_OUTLINE.md](PRESENTATION_OUTLINE.md)
